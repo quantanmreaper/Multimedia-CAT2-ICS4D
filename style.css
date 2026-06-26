@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333; /* High contrast text for accessibility */
+    padding: 20px;
+}
+
+/* Student Info Styling */
+.student-info {
+    background-color: #fff;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #2c5e1a; /* Earthy green */
+    margin-bottom: 20px;
+}
+
+/* Responsive Video CSS */
+.video-wrapper {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+video {
+    width: 100%; /* Ensures the video shrinks/grows with the screen */
+    height: auto;
+    border-radius: 5px;
+}
+
+.description {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Accessible Button Styling */
+button {
+    background-color: #2c5e1a;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1a3a10;
+}
+
+/* Keyboard Accessibility: Clear focus outline */
+button:focus-visible {
+    outline: 3px solid #ff9900;
+    outline-offset: 2px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
